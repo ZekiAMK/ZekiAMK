@@ -1,15 +1,35 @@
-### Software Engineering Student @ SDU Sønderborg, Denmark
+### Co-Founder of ALTKEN | Software Engineering Student @ SDU Sønderborg, Denmark
+
+---
+
+## About Me
+
+I'm a software developer and entrepreneur passionate about building software across different platforms, solving real-world problems, and turning ideas into functional products.
+
+My interests include artificial intelligence, automation, and scalable system design.
+
+---
+
+## ALTKEN
+
+**Co-Founder & Software Developer**
+
+ALTKEN is a software development studio based in Sønderborg, Denmark, focused on delivering custom software solutions across industries and platforms.
+
+Our areas of development include web, mobile and desktop applications, enterprise systems, artificial intelligence, business automation, and game development.
+
+🌐 [Visit ALTKEN](https://altken.netlify.app/)
 
 ---
 
 ## Focus Areas & Skills
 
-* **Mobile App Development:** Android lifecycle, notification systems, and local persistence.
-* **UI/UX & Polish:** Creating modern, dark-themed, and highly polished application interfaces.
-* **Software Architecture:** Scalable project structures, MVVM architecture, and clean design patterns.
-* **Web Development:** Responsive and modern website development.
-* **Game Development:** Currently learning game development with **Godot (C#)**.
-* **Backend & Database:** C#, .NET, SQLite, and local persistence systems.
+* **Application Development** — Web, mobile, and desktop applications.
+* **Backend Development** — C#, .NET, ASP.NET Core, and REST APIs.
+* **Database Management** — PostgreSQL, SQLite, and Entity Framework Core.
+* **Software Architecture** — MVVM, Clean Architecture, and modular system design.
+* **AI & Automation** — AI-assisted applications, intelligent systems, and workflow automation.
+* **Development Tools** — Git, GitHub, and Docker.
 
 ---
 
