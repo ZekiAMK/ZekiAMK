@@ -1,6 +1,5 @@
 ### Co-Founder of ALTKEN | Software Engineering Student @ SDU Sønderborg, Denmark
 
----
 
 ## About Me
 
@@ -8,7 +7,6 @@ I'm a software developer and entrepreneur passionate about building software acr
 
 My interests include artificial intelligence, automation, and scalable system design.
 
----
 
 ## ALTKEN
 
@@ -20,7 +18,6 @@ Our areas of development include web, mobile and desktop applications, enterpris
 
 🌐 [Visit ALTKEN](https://altken.netlify.app/)
 
----
 
 ## Focus Areas & Skills
 
@@ -31,7 +28,6 @@ Our areas of development include web, mobile and desktop applications, enterpris
 * **AI & Automation** — AI-assisted applications, intelligent systems, and workflow automation.
 * **Development Tools** — Git, GitHub, and Docker.
 
----
 
 ## Flagship Personal Projects
 
